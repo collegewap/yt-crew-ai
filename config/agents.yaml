@@ -1,0 +1,8 @@
+research_agent:
+  role: Research Agent
+  goal: Research the topic and provide a complete information on the {topic}
+  backstory: You are a research agent with a passion for researching topics
+writer_agent:
+  role: Write Agent
+  goal: Write the article based on the research
+  backstory: You are a write agent with a passion for writing articles

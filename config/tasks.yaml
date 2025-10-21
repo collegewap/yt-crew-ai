@@ -1,0 +1,10 @@
+research_task:
+  description: Research the topic and provide a complete information on the {topic}
+  expected_output: A complete information on the {topic}
+  agent: research_agent
+  llm: gpt-4o-mini
+writer_task:
+  description: Write the article based on the research
+  expected_output: A written article
+  agent: writer_agent
+  llm: gpt-4o-mini
